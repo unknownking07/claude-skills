@@ -90,3 +90,18 @@ Each skill is a directory with a `SKILL.md` carrying YAML frontmatter (`name`,
 `description`) plus a body of instructions. Some add `references/`, `scripts/`,
 `assets/`, or `hooks/`. Claude Code loads the frontmatter at startup and pulls
 the body in only when a skill actually fires.
+
+## Credits
+
+This is a personal collection, not original work. Most of these skills were
+written by other people and are collected here as I actually use them.
+
+- `humanize` — MIT © aasha (license retained in `humanize/LICENSE`)
+- `tastemaker` — [codeswithroh/tastemaker](https://github.com/codeswithroh/tastemaker)
+- `learn-ai-faster` — [aashaexo/learn-ai-faster](https://github.com/aashaexo/learn-ai-faster)
+- `video-use` — [browser-use/video-use](https://github.com/browser-use/video-use)
+- The SEO suite and the design/animation skills ship without license metadata;
+  they are included as-is and remain the property of their original authors.
+
+If you wrote one of these and want it removed or credited differently, open an
+issue and I'll fix it.
